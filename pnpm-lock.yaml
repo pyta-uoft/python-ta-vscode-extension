@@ -18,8 +18,8 @@ importers:
         specifier: ^11.4.1
         version: 11.4.1
       vscode-jsonrpc:
-        specifier: ^8.1.0
-        version: 8.1.0
+        specifier: ^10.0.2
+        version: 10.0.2
       vscode-languageclient:
         specifier: ^8.1.0
         version: 8.1.0
@@ -1649,6 +1649,10 @@ packages:
   version-range@4.15.0:
     resolution: {integrity: sha512-Ck0EJbAGxHwprkzFO966t4/5QkRuzh+/I1RxhLgUKKwEn+Cd8NwM60mE3AqBZg5gYODoXW0EFsQvbZjRlvdqbg==}
     engines: {node: '>=4'}
+
+  vscode-jsonrpc@10.0.2:
+    resolution: {integrity: sha512-U6K7wa1t8jTZf7eoHJLKSNdHE0oi9r/+/4TSXWPSLQ2FSQVMYLR5TvzQHrYjwW/lLjq0eTm+pi8vWz4jSV7o4w==}
+    engines: {node: '>=14.17.0'}
 
   vscode-jsonrpc@8.1.0:
     resolution: {integrity: sha512-6TDy/abTQk+zDGYazgbIPc+4JoXdwC8NHU9Pbn4UJP1fehUyZmM4RHp5IthX7A6L5KS30PRui+j+tbbMMMafdw==}
@@ -3322,6 +3326,8 @@ snapshots:
       convert-source-map: 2.0.0
 
   version-range@4.15.0: {}
+
+  vscode-jsonrpc@10.0.2: {}
 
   vscode-jsonrpc@8.1.0: {}
 
