@@ -110,11 +110,20 @@ wheels = [
 
 [[package]]
 name = "astroid"
-version = "4.0.4"
+version = "4.3.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/07/63/0adf26577da5eff6eb7a177876c1cfa213856be9926a000f65c4add9692b/astroid-4.0.4.tar.gz", hash = "sha256:986fed8bcf79fb82c78b18a53352a0b287a73817d6dbcfba3162da36667c49a0", size = 406358, upload-time = "2026-02-07T23:35:07.509Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2d/87/5732fa68bf100a095cfcbd108f919220d995db99e1a7502b8119a869fd62/astroid-4.3.4.tar.gz", hash = "sha256:d515a105722b72098bbe82d430d65e635f742b6cbac3bdfaf8b7c188b87c5e39", size = 444627, upload-time = "2026-10-08T09:36:44.122Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b0/cf/1c5f42b110e57bc5502eb80dbc3b03d256926062519224835ef08134f1f9/astroid-4.0.4-py3-none-any.whl", hash = "sha256:52f39653876c7dec3e3afd4c2696920e05c83832b9737afc21928f2d2eb7a753", size = 276445, upload-time = "2026-02-07T23:35:05.344Z" },
+    { url = "https://files.pythonhosted.org/packages/16/d4/f23c0ac6e6de33ba5686cb21c672c95e0c2d3d4c9351f16d3b5fed818652/astroid-4.3.4-py3-none-any.whl", hash = "sha256:2bcd0d02648a443a4b818c952c3550091989daefac3c12d3b83b2289482e0818", size = 288310, upload-time = "2026-10-08T09:36:42.284Z" },
+]
+
+[[package]]
+name = "asttokens"
+version = "3.0.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/25/1e/faf0f247f6f881b98fc4d6d07e14085cb89d13665084e6d6ac1dc2c03d0b/asttokens-3.0.2.tar.gz", hash = "sha256:3ecdbd8f2cc195f53ccada3a613538bb5f9ef6f6869129f13e03c30a677b8fe2", size = 63136, upload-time = "2026-07-12T03:31:49.084Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d4/2b/04b8a15f3a1c77bc79ddf5c73875327f34b4fa75982df2b76e45e402d364/asttokens-3.0.2-py3-none-any.whl", hash = "sha256:9da13157f5b28becde0bd374fc677dcd3c290614264eff096f167c469cd9f933", size = 28702, upload-time = "2026-07-12T03:31:47.542Z" },
 ]
 
 [[package]]
@@ -875,7 +884,7 @@ wheels = [
 
 [[package]]
 name = "pylint"
-version = "4.0.6"
+version = "4.1.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "astroid" },
@@ -886,9 +895,9 @@ dependencies = [
     { name = "platformdirs" },
     { name = "tomlkit" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7d/1d/3bb57f303701549550d74bf7ced2b07412be97125c167a0c9d216aa9f762/pylint-4.0.6.tar.gz", hash = "sha256:52f19191bee08bf103f9705ad1a0ece4aa5a0a4ef2bdcbd969375a1e6f6579d5", size = 1585588, upload-time = "2026-06-14T14:43:26.772Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e5/68/c205f6074acbaac2390c4bcba30ae2604fb5434e834508225f4ce2503393/pylint-4.1.5.tar.gz", hash = "sha256:e6f1b42eefe7ac926ea0eb50f9528466610e6d77144a3e32357b992aa1adc6d5", size = 1768918, upload-time = "2026-11-29T20:05:52.406Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ab/da/acb2e7d4dbd2dfb792d38c0d850481f29ad7049b356d23f56c687d35203b/pylint-4.0.6-py3-none-any.whl", hash = "sha256:d11a0e1fdb7b1cd46ec5d6fc78fee8b95f28695b2d6140e5809925f61e32ea54", size = 538389, upload-time = "2026-06-14T14:43:24.873Z" },
+    { url = "https://files.pythonhosted.org/packages/ae/5b/32c466a833fe2b79081dc10c4cd311680dfc2de63c311214756b00beb5d8/pylint-4.1.5-py3-none-any.whl", hash = "sha256:37de19e5e6c853c832ca6e7a619cecf4ba595fd4e27a4bbc576e8f29a09dcd8d", size = 591827, upload-time = "2026-11-29T20:05:50.481Z" },
 ]
 
 [[package]]
@@ -935,18 +944,21 @@ wheels = [
 
 [[package]]
 name = "python-ta"
-version = "2.13.1"
+version = "2.14.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
     { name = "astroid" },
+    { name = "asttokens" },
     { name = "black" },
     { name = "click" },
     { name = "colorama" },
     { name = "jinja2" },
     { name = "lsprotocol" },
     { name = "markdown-it-py" },
+    { name = "markupsafe" },
     { name = "mypy" },
+    { name = "packaging" },
     { name = "platformdirs" },
     { name = "pycodestyle" },
     { name = "pygments" },
@@ -958,9 +970,9 @@ dependencies = [
     { name = "typeguard" },
     { name = "wrapt" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0e/1a/2eaefec183f1aea012e3f45145897a5f7c44e240bc3c606bdc6a95cc71e2/python_ta-2.13.1.tar.gz", hash = "sha256:2d04f2d3495810999d100fc5f20f6377b983f3eb5070704b6fe6b18c65744ad8", size = 989317, upload-time = "2026-08-12T17:29:55.626Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ab/56/6090f5806e49e51699bce9e9b902ef0360143a01d0fe22b934e7b9a58306/python_ta-2.14.0.tar.gz", hash = "sha256:0755eb90be1f60b851460707077604afeaba6555cd450334383e101b34ef59fb", size = 1018615, upload-time = "2026-12-11T20:21:04.093Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c4/d2/57415e03e02e69b60c52d02ea12b0e2d4da7df3d3a0e24e4aa101edbbdfd/python_ta-2.13.1-py3-none-any.whl", hash = "sha256:8d58c4f5b2b55d3be514e40e5ec5a8cda488e5e62b832f7df7878b98c64c79ac", size = 1919704, upload-time = "2026-08-12T17:29:52.634Z" },
+    { url = "https://files.pythonhosted.org/packages/a5/c1/e6dac1e4cc1fee9957dcdcfff442faf6925d094dfc5250d3453fe8d7c246/python_ta-2.14.0-py3-none-any.whl", hash = "sha256:2eef9f1f7b1756c364ed48c17d7db223de584f04ee1b7ea70be70f13ac2c64f2", size = 1047987, upload-time = "2026-12-11T20:21:01.423Z" },
 ]
 
 [[package]]
@@ -984,7 +996,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "pygls", specifier = ">=2.1.1" },
-    { name = "python-ta", specifier = "==2.13.1" },
+    { name = "python-ta", specifier = "==2.14.0" },
 ]
 
 [package.metadata.requires-dev]

@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "pygls>=2.1.1",
-    "python-ta==2.13.1",
+    "python-ta==2.14.0",
 ]
 
 [dependency-groups]
